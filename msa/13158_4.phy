@@ -1,0 +1,342 @@
+ 37 424
+Hypocrea_americana_GJS92-93_DQ835434             CCCCTCCTTT --GG--CGCA C--GCAAAAA AAAAA----- -TTTG-CTG-
+Hypocrea_citrina_CBS_89485_DQ835441              CCCCTCCTTT --GG--CGCA CACGCAAAAA --------TT TTTTG-CTG-
+Hypocrea_decipiens_GJS97-207_EF550995            CCCCTCCTTT --GG--CGCA CACGCAAA-- -----TTTTT TTTTG-CTG-
+Hypocrea_intricata_GJS02-78_EU248630             CCCCTCCTTT --GG--C--A ---GCAAA-- -------TTT TTTTG-CTG-
+Hypocrea_jecorina_ATCC24449_DQ025754             CCCCTCCTTT -GGG--CG-A C--GCAAA-- ------TTTT TTTTG-TTG-
+Hypocrea_lutea_CBS102037_AY737731                CCCCTCCTTT T-GG--CGGA C--GCAAAAA AAA------T TTTTG-TTGG
+Hypocrea_melanomagna_CBS114236_AY737751          CCCCTCCTTT T-GG--CGGA C--GCAAAA- ------TTTT TTTTG-TTGG
+Hypocrea_microcitrina_GJS97-248_DQ835449         CCCCTCCTTT --GGTGCATA C--GCAAA-- ------TTTT TTTTG-TTG-
+Hypocrea_nigrovirens_CBS114330_AY737744          CCCCTCCTTT GCAG--CA-A C--GCAAAA- ---------T TTTTAGGCGG
+Hypocrea_pezizoides_CBS115283_AY937438           CCCCTCCTTT --GG--C--A CC-GCAAAA- ------TTTT TCTTG-CTG-
+Hypocrea_pilulifera_CBS81468_AY737747            CCCCTCCTTT ---GC-CAGA C--GCAAA-- -------TTT TTTTGGCTG-
+Hypocrea_protopulvinata_CBS73983_DQ835427        CCCCTCCTTT --GG--CGTA C--GCAAA-- -------TTT TTTTG-CTG-
+Hypocrea_psychrophila_Hy8_AY737752               CCCCTCCTTT TTGGTACAGA CA-ACAG-TT CTTTTTTTTT TTTTGGGTG-
+Hypocrea_pulvinata_GJS94-20_DQ835433             CCCCTCCTTT --GG--CGCA C--GCAAAAA AAA------- -TTTG-CAG-
+Hypocrea_rodmanii_GJS89-120_EU338285             CCCCTCCTTT GGGGG-CGGA CTTGCAAA-- -----TTTTT TTTTGCTT-G
+Hypocrea_stilbohypoxyli_CBS112888_AY376062       CCCCTCCTTT T--G--C--A CA-GCAAAAA --------TT TTCTGTCTG-
+Hypocrea_sulphurea_GJS95-190_DQ835448            CCCCTCCTTT --GGCGCACA CAAGCAAAAT TTTTTTTTCT TTTTG-CTG-
+Hypocrea_victoriensis_GJS99-130_EU338331         CCCCTCCTTT --GGCGCACA CAAGCAAATT TTTTCTTTCT TTTTG-CTG-
+Trichoderma_arundinaceum_CBS119575_EU338275      CCCCTCCTTT --GGTACAGA CCTGCAAA-- -------TTT TTTTG-CTG-
+Trichoderma_atroviride_CBS14295_AF456891         CCCCTCCTTT --GG--C--A CA-GCAAAA- --------TT TTCTGGCTG-
+Trichoderma_erinaceus_DAOM166121_DQ109547        CCCCTCCTTT --GG--CTCA ---GCAAAAA AA------TT TTCTGGTTG-
+Trichoderma_hamatum_DAOM167057_AY750893          CCCCTCCTTT --GG--C--A CA-GCAAAAA --------TT TTCTGGCTG-
+Trichoderma_konigiopsis_TUFC60895_CBS81768       CCCCTCCTTT --GG--C--A ---GCAAA-- -------TTT TTCTG-CTG-
+Trichoderma_koningii_CBS98897_DQ289007           CCCCTCCTTT --GG--C--A ---GCAAAAA -------TTT TTCTG-CTG-
+Trichoderma_koningiopsis_DAOM222105_AY376042     CCCCTCCTTT --GG--C--A ---GCAAA-- -------TTT TTTTG-CTG-
+Trichoderma_lieckfeldtiae_CBS123050_EU856325     CCCCTCCTTT --GG--C--A CA-GCAAAAA --------TT TTCTGGCTG-
+Trichoderma_longibrachiatum_DAOM166989_EU338335  CCCCTCCTTT -GGG--CG-A C--GCAAA-- ------TTTT TTTTG-TTG-
+Trichoderma_paucisporum_CBS118645_DQ109540       CCCCTCCTTT --GG--C--A CA-GCAAAAA A-------TT TTCTGGCTG-
+Trichoderma_pseudolacteum_TUFC61490              CCCCTC-TTT --GG--CGCA CAGGCAAAAA AA-------T TTTTGGCTG-
+Trichoderma_pseudolacteum_TUFC61496              CCCCTC-TTT --GG--CGCA CAGGCAAAAA A-------TT TTTTGGCTG-
+Trichoderma_pseudolacteum_TUFC61502              CCCCTC-TTT --GG--CGCA CAGGCAAAAA A-------TT TTTTGGCTG-
+Trichoderma_pseudolacteum_TUFC61505              CCCCTC-TTT --GG--CGCA CAGGCAAAAA A-------TT TTTTGGCTG-
+Trichoderma_pseudolacteum_TUFC61509              CCCCTC-TTT --GG--CGCA CAGGCAAAAA A-------TT TTTTGGCTG-
+Trichoderma_pubescens_DAOM166162_AY750887        CCCCTCCTTT --GG--C--A CA-GCAAAA- -------TTT TTCTGGCTG-
+Trichoderma_scalesiae_GJS03-74_DQ841726          CCCCTCCTTT T--G--C--A CA-GCAAAAA -------CTT TTCTGGCTG-
+Trichoderma_viride_CBS101526_AY376053            CCCCTCATTT T--G--C--A CA-GCAAAA- -------TTT TTCTGGCAG-
+Trichoderma_viridescens_CBS33372_DQ307523        CCCCTCCTTT --GG--C--A CA-GCAGAAA --------TT TTCTGGCTG-
+
+                                                 CTTTGGATGG AGTT-AGTGG GG-------C AA-------- ------C-GA
+                                                 CCTTGGATGA -TTTAAGTGG GG-------C A--TT----- --------GA
+                                                 CCTCAGTTGA TTTT-AGTGG GG-------C ---T------ ----G-CTGA
+                                                 CCTCGTTTGA CTTTTAGTGG GGTGC----C AACTTTTTTT ---------C
+                                                 CGTTT-CGGG TTTT-AGTGG GGA-T---GC A--------- ----C-CTC-
+                                                 CCATT-CTGG TTTT-AGTGG GAA-C---GC A--T------ ------GTG-
+                                                 CCATT-CTGG TTTT-AGTGG GAA-C---GC A--T------ ------GTG-
+                                                 CCAT----GA TTTT-AGTGG GG-------C ---T------ ----G--TGA
+                                                 TGTTT----G TTTT-AGTGG GGT-T---GC A--------- ---------C
+                                                 CCTTGTTTGG TTTTTAGTGG GGTATCAAGC G--TTT---- --------GG
+                                                 CCTCGTTTGG TATT-AGTGG GGTG-----C ---TTTTT-- ----G--TG-
+                                                 CTTTAGATGG AGTT-AGTGG GGGGGG--GC AA-T------ --------GA
+                                                 CCAT---TGG GTTT-GGTGG GGGGT---GC A--------- ------CTGG
+                                                 CTTTGGACGG AGTT-AGTGG GG-------C AA-------- ------C-GA
+                                                 TCTTGATTGG TTTT-AGTGG GGT-----GA A--TT----- ----C-GTC-
+                                                 CCTTG-TTGG CTTTTAGTGG GGTGT----C AA-TTTT--- ----GTTTGG
+                                                 CCTT----GG TTTTT-GTGG AGA------C A--TT----- ------C-AA
+                                                 CCTTG---GA TTTT--GTGG AGA------C A-CT------ ----CA-TC-
+                                                 CCTTACTAGG TTTT-AGTGG GG-GC---GC T--------- ----CCTTGG
+                                                 CCTTGCTTGG CTTTTAGTGG GGTGC----C AACTTTTTTT T---GTTTGG
+                                                 CCTTGTTTGG TTTTTAGTGG GGTGC----C AACTTTTT-- --------GG
+                                                 CCTTGGTTGG TTTTTAGTGG GGTGC----C AAATT----- -----TTTGG
+                                                 CCTCGTTTGA CTTT-AGTGG GGTGT----C AA-TTTTTTT TTT-----GG
+                                                 CATCGTTTGG TTTTTAGTGG GGTGT----C AA-TTTTTTT --------G-
+                                                 CCTCGTTTGA CTTT-AGTGG GGTGT----C AA-TTTTTTT TTT-----GG
+                                                 CCTTGTTTGG CTTTTAGTGG GGTGT----C AA-TTTTTT- ----G-TTGG
+                                                 CGTTT-CGGG TTTT-AGTGG GGA-T---GC A--------- ----C-CTC-
+                                                 CCTTGTTTGG CTTTTAGTGG GGTGT----C AA-TTTTTTT T-----CTGG
+                                                 CCTTGATTGG ATTT-AGTGG GGT-----GC A--------- ----C--TGA
+                                                 CCTTGATTGG ATTT-AGTGG GGT-----GC A--------- ----C--TGA
+                                                 CCTTGATTGG ATTT-AGTGG GGT-----GC A--------- ----C--TGA
+                                                 CCTTGATTGG ATTT-AGTGG GGT-----GC A--------- ----C--TGA
+                                                 CCTTGATTGG ATTT-AGTGG GGT-----GC A--------- ----C--TGA
+                                                 CCTTGTTTGG TTTTTAGTGG GGTGC----C AAATTTT--- --------GG
+                                                 TCTTGCTTGG CTTTTAGTGG GGTGC----C AGCTTT---- ----G-TTGG
+                                                 TCTTGTTTGG CTCTGAGTGG GGTGT----C AA-TTTTT-- ----G-TTGG
+                                                 CCATGGCTGG CTTTTAGTGG GGTGC----C GTCTTTTTTT TTTTTTTTGG
+
+                                                 TCGCGACCCC --GCCACA-- ---------- ---T-GC--C CTT--AA---
+                                                 CCGCAACTCC --GCCAC--- ---------- ---T-AC--C -CTCGAC---
+                                                 TCGCAACCCC --GCTACTG- ---------- -CCC-TC--G ACT--TCAA-
+                                                 TGGCAGCCCC --GCTAT--- ---------- ---T-GT--C GCT--GT---
+                                                 CAGCAA---- --ACTATC-- ---------- ---C-TC--T GCC--GC---
+                                                 CAGCGACCCC --ACCATTGC CTCTGGCTCT TATC-TC--T GCT--GC---
+                                                 CAGCGACCCC --ACCATTGC CTCTGGCTCT TATC-TC--T GCT--GC---
+                                                 TCGCAACCCC CCACTAC--- ---------- ---CAGC--A ACT--ACCAA
+                                                 CACCAACCCC --GCTAC--- ---------- -AGC-TC--- ACT--GC---
+                                                 CAGCAACCCC --GCTAT--- ---------- ---C-GC--C ACT--GC---
+                                                 TAGCAACCCC --ACCATG-- ---------- -ACCTACGAC ACTCTGT---
+                                                 TCGCGACCCC --GCCACA-- ---------- ---T-GC--C CTT--GA---
+                                                 TCGTACCTTT TAGTCAC--- ---------- ---T-GC--T TCTA-GCTTC
+                                                 TCGCAACCCC --GCCACA-- ---------- ---T-GC--C -CT-CAAC--
+                                                 --GCAACCTC --ACCACTGC CTCTGGCT-- -GTC-----T G---------
+                                                 CAACAACCCC --GCTAT--- ---------- ---T-GC--C ACT--GT---
+                                                 CACAAACCCC --GCCAC--- ---------- ---TATC--C CTCGAGT---
+                                                 -ACAAACCCC --GCCAC--- ---------- ---C-AC--C CTCGAGT---
+                                                 GAGCAACCCC CCACTACTA- ---------C CTGT-GC--C ACTCTGTTA-
+                                                 CTGCAACCCC --GCTAT--- ---------- ---C-GC--C ACT--GT---
+                                                 CAGCAACCCC --GCTAT--- ---------- ---C-GC--C ACT--GT---
+                                                 CAGTGACCCC --GCCAT--- ---------- ---C-GC--C ACT--GTT--
+                                                 C---AACCCC --GCTAT--- ---------- ---T-GC--C ACT--GT---
+                                                 -AGCAACCCC --GCTAT--- ---------- ---C-GC--C GCT--GT---
+                                                 C---AACCCC --GCTAT--- ---------- ---C-GC--C ACT--GT---
+                                                 CAGCAACCCC --GCTAT--- ---------- ---T-GC--C ACC--GT---
+                                                 CAGCAAACC- --ACTATC-- ---------- ---C-TC--T GCC--GC---
+                                                 CAGCAACCCC --GCTAT--- ---------- ---C-GC--C ACT--GT---
+                                                 TTACGACCCC --GCCACT-- --TTGGCTTC AGTC-CC--A AGT--GC---
+                                                 TTACGACCCC --GCCACT-- --TTGGCTTC AGTC-CC--A AGT--GC---
+                                                 TTACGACCCC --GCCACT-- --TTGGCTTC AGTC-CC--A AGT--GC---
+                                                 TTACGACCCC --GCCACT-- --TTGGCTTC AGTC-C---A AGT--GC---
+                                                 TTACGACCCC --GCCACT-- --TTGGCTTC AGTC-CC--A AGT--GC---
+                                                 CAGCAACCCC --GCTAT--- ---------- ---T-GC--C ACT--GT---
+                                                 CAGCGACCCC --GCTAT--- ---------- ---C-GC--C ACT--GT---
+                                                 CAGCGACCCC --GCCAT--- ---------- ---C-GC--C ACT--GT---
+                                                 CAACAACCCC --GCTAT--- ---------- ---C-GC--C GTT--GT---
+
+                                                 ---------- CTGTG----- ACC-AA---- CAGT-----A TC--------
+                                                 ---------- TTACA----- ATCTGT--GT GA-C----CA TCGGTGTCAG
+                                                 TCTGTGT-GA CCACC--AGC GTC-AT--CG CAG-----CA TT--GTG---
+                                                 CCC------- TCATC----C ATC-GTC-C- CAAC---GAA TTGCACT---
+                                                 CCT---C-TG CTCT-----C GTC--T--C- CAA-----CA CCT--TTGG-
+                                                 CTTTGGC-TG CCCTT----C ATC--T--C- CGGTC--GCA ACT--TT---
+                                                 CTTTGGC-TG CCCTT----C ATC--T--C- CGGTC--GCA ACT--TT---
+                                                 TCTG----TG TGACTG---- GTC-AT---- CAGTGT--CA TTC-GTT---
+                                                 C--------G CT-T------ GTC-----C- CTGT---GCA CC--ACTACG
+                                                 CCC------- TCGTC----C ATC-GC--C- CAAC---ACA CT---CT---
+                                                 ---------- CTATG----T GCCTCTCGTT CTGTCT-ACG TCG---T---
+                                                 ---------- CTGTG----- ACC-AA---- CAGT-----A TC--------
+                                                 TCTGC----- CCATG----C GCCTGTC-TT CAGC-----A TCCGTCT---
+                                                 ---------- -TGTG----- ACC-AA---- CAGT-----A TC--------
+                                                 -TTTGGT-CG TCAC-----C ATC-AT--C- --GTC--GCC C---AATGG-
+                                                 CCC------- TCATC----C ATC-AT--C- CCG----ACA ----ATTG--
+                                                 CCAAT----- CTATGTG--- ACC-AT--TG TAGCG--ACA CTACAATGC-
+                                                 CCAAT----- CTATGTG--- ACC-AA--TG CAGCA--ACA CTACAATG--
+                                                 CCTGTTCGCA CTCTT----C ATC-GC--C- CAAT---GCA CCTCAT-CA-
+                                                 CC-------- ---------C GTC-----C- CAAC---GAA TTG---T---
+                                                 CCT------- TCATC----C ATC-ATC-C- CATT---GCC TTGTTCT---
+                                                 CCT------- -CATG----C ACT-AC--C- CAAC---ACA ------T---
+                                                 CCC------- TCATC----C ATC-GTC-C- CAAC---AAA ATGCACT---
+                                                 CCC------- TCGTC----C ATC-GTC-T- CAA-----CA A---ATTG--
+                                                 CCC------- TCATC----C ATC-GTC-C- CAAC---AAA ATGCACT---
+                                                 CGC------- ---TC----C ATC-GC--C- CAGC---ATA TCCACTT---
+                                                 CCT---C-TG CTCT-----C GTC--T--C- CAA-----CA CCT--TTGG-
+                                                 CCC------- TCATC----C ACT-GC--C- CAAC---ACA TT---TTACC
+                                                 CC-------G TCAT-----C ATC-AT--C- CAGCCTTGCA CCTCATTCAT
+                                                 CC-------G TCAT-----C ATC-AT--C- CAGCCTTGCA CCTCATTCAT
+                                                 CC-------G TCAT-----C ATC-AT--C- CAGCCTTGCA CCTCATTCAT
+                                                 CC-------G TCAT-----C ATC-AT--C- CAGCCTTGCA CCTCATTCAT
+                                                 CC-------G TCAT-----C ATC-AT--C- CAGCCTTGCA CCTCATTCAT
+                                                 C--------- TCACA----C ATT-GC--C- CAAC---ATA TT---TT---
+                                                 CCC------- TCATC----C ATC-GTC-C- CAAC---ACA CTGTACT---
+                                                 CCC------- TCATC----C ATC-GTC-C- CAAC---ACA TTGTGCT---
+                                                 GCC------- TCATC----C ATC-GTC-C- CAAC----AA TTTGACCT--
+
+                                                 -ATCTCTCAA CA-ATA---C AA--TTCATC ACGCTCA--- ---TCTTT--
+                                                 CAT-T---GT --GATT---C A---TCT--T G--CTCA--- ---TTTTT--
+                                                 -AT-TT--AT TTCGTC---C AG-CTCTATC G--CTCGGT- ---TTTGCC-
+                                                 CTC-TCA-AT TGCAT----C A---CCTCTC G-ACTCAATT ---TCTCT--
+                                                 CGC-TT--GC GTCAT----C A---ACCTTC --CAACAG-- ---TCTGC--
+                                                 CG--TTT-AT CTCATTGGGC A---TCCATC ACCATCATAT C-TTCTTC--
+                                                 CG--TT--AT CTCATTGGGC A---TCCATC GCCATCATAT C-TTCTTC--
+                                                 CATGTT--AT C-TAT----C AAGCTCTGCC G--TCCGC-- ---TATACTT
+                                                 CAG-TT--GT CCAAC---GC G---TCT-TC GTTTTCA--- ---TTTGCA-
+                                                 -AC-TT---- -CGA------ A---TCT--- ---TTGA--- ---TTTTT--
+                                                 CGA-TC--AC CCCAT----C AA-TTCCTTT --CATCAAGC CGCTATTT--
+                                                 -ATCTCTCAA CA-AT---GC GA--TTCATC ATGTTCA--- ---TCTTC--
+                                                 --C-TCA-AT ATTGT----C AA--TTTATC AAGCT----- ---TCTTTT-
+                                                 -ATCTC--AA CA-ATA---C GA--TTCATC ATGCTCA--- ---TCTTT--
+                                                 ----AACCAA CTCA-----C A---TT-GCC -TTGTC-TTT GCTCCTTTCT
+                                                 -AT-CTCAAT CGCAT----C G---TCATTT ---CTCA--- ---TTTTT--
+                                                 GAT-TCACTT CTCGT----C A--TTATGCC C-CGCCAC-- ---TCTGCGT
+                                                 CAGTTCACTT CTCGT----C A--TTATGCT C-CGCCA--- C--TGTGCGT
+                                                 -AC-T---GT CA-AT----C G---TCTCTT A-CTTT---- ---TCTTCTC
+                                                 -AC-TCA-AT TGCAT----C G---TCTTCT ----CCA--- ---TCTCTGT
+                                                 CAC-TCA-AT CGCAT----C G---TCTTTT G-CCTCAA-- ---TTT----
+                                                 -GC-T----- ---A-----C G---T----- ---ATCAA-- ----CTGCTT
+                                                 CAT-TCA-AT CGCAT----C G---TCTTTT G-ACTCGAT- --CTCTCC--
+                                                 CAC-TC---T TTCA------ A---TCG--- --CATCG--- ---CCTTT--
+                                                 CGT-TCA-AT CGCAT----C G---TCTTTT G-ACTCGATT ---TCTCT--
+                                                 -GT-TCA-AT CGCAT----C G---TCGGTT ---CTCAATT T-CTTTTC--
+                                                 CGC-TT--GC GTCAT----C A---ACCTTC --CAACAG-- ---TCTGC--
+                                                 TGC-TCA-GT CGTAT----C G---TCTGTT --CTCAAATT T-CTCTTC--
+                                                 CAT-CCCCAA CTCACTC-GC A---TTTACC --CTTTATTT C-TTCTTCTT
+                                                 CAT-CCCCAA CTCACTC-GC A---TTTACC --CTTTATTT C-TTCTTCTT
+                                                 CAT-CCCCAA CTCACTC-GC A---TTTACC --CTTTATTT C-TTCTTCTT
+                                                 CAT-CCCCAA CTCACTC-GC A---TTTACC --CTTTATTT C-TTCTTCTT
+                                                 CAT-CCCCAA CTCACTC-GC A---TTTACC --CTTTATTT C-TTCTTCTT
+                                                 -AC-TT---- -CAAT----C A--------- -------ATT T-CTGTTT--
+                                                 CGT-TCA-GT CGCAT----C G---TCT-TT GGCCTCAATT ---TCTTTT-
+                                                 CAT-TCA-AT CGCAT----C G---TCTTTT G-CCTCAATT ---CCTTT--
+                                                 CAC-TCA-AT CACAT----C G---TCTTCT G-CCTCATTT ---TCTCC--
+
+                                                 AC---TT--C AATT-TTGCT AACCATG-CT TCGCTTTATA GGAAGCTGCC
+                                                 GT---TT--C AATC-TCGCT AACCATG-CT TCGCTTTATA GGAAGCCGCC
+                                                 ATTTGTTTCC AATC-ATGCT AACCATG-TT CCTCTCTATA GGAAGCCGCC
+                                                 GT--GGTT-C A-TT-ATGCT GATCATGCTT -CAATCAATA GGAAGCCGCC
+                                                 GC--AG---C AAT----GCT AATCA-TTTT CCCCTCAACA GGAAGCCGCC
+                                                 GC---ATT-C AATC-GTGCT AACCATGATT -CCCTCAACA GGAAGCCGCC
+                                                 GC---ATT-C AATC-GTGCT AACCATGATT -CCCTCAACA GGAAGCCGCC
+                                                 AT--GTTTCC GA-C-ATGCT AACCATG-TT TCTCTCTATA GGAAGCCGCC
+                                                 GC--GAG--C GAT----GCT AACTATGACT CCCCTCAACA GGAAGCCGCT
+                                                 GT--AATT-C A-TT-TTATT AATCATA-CT CGACTCAATA GGAAGCCGCC
+                                                 -TTCGTTT-C G-TCAATGCT AACAATG-TT TCCCTCTGTA GGAAGCCGCC
+                                                 GC---TT--C AATT-TTGCT AACCATG-CT TCGCTTTATA GGAAGCTGCC
+                                                 GTTCATTTTC AGTC-ATGCT AACCGCA-TT TTCTTCAACA GGAAGCCGCC
+                                                 AC---TT--C AATT-TTGCT AATCAGG-CT TCGCTTTATA GGAAGCTGCC
+                                                 -C---TTTTC AGTC-ATGCT AACCATGTTT -CCCTCAATA GGAAGCCGCC
+                                                 GT--AATT-C A-TT-GTGCT GATCATGTTT -CAATCAATA GGAAGCCGCC
+                                                 TTCTGGT-CC AAGT-ATGCT AACCATGATT T-GCTCTACA GGAAGCCGCC
+                                                 TTCTGGTT-C AAGT-ATGCT AACCATGATT T-GCTCTACA GGAAGCCGCC
+                                                 ATCT-ATT-C GATT-GTACT GACCA-ATTT CCCCTCAACA GGAAGCCGCC
+                                                 GT--GGTT-C A-TT-GTGCT AATCATGCTT -CAATCAATA GGAAGCCGCC
+                                                 AT--GATT-C A-TT-GTGCT AATCATGTTT -CAACCAATA GGAAGCCGCC
+                                                 G---GTT--C -ATT-GTGCT AATCATACTT -CAATCAATA GGAAGCCGCC
+                                                 AT--GGTT-C G-TT-GTGCT AATCTTG-CT TCAATCAATA GGAAGCCGCC
+                                                 ATT------C A-TT-GTGCT GATCATG-TT TCAATCAATA GGAAGCCGCC
+                                                 AT--GGTT-C A-TT-GTGCT AATCATG-CC TCAATCAATA GGAAGCCGCC
+                                                 ----GGTT-C A-TC-GTGCT GATCATA-AT TCAATCAATA GGAAGCCGCC
+                                                 GC--AG---C AAT----GCT AATCA-TTTT CCCCTCAACA GGAAGCCGCC
+                                                 ----GGTT-C A-TT-GTGCT GATCATG-CT TCAATCAATA GGAAGCCGCC
+                                                 GC---AT--C AGTC-ATGCT AATTATGTTT -CCCTCAATA GGAAGCCGCC
+                                                 GC---AT--C AGTC-ATGCT AATTATGTTT -CCCTCAATA GGAAGCCGCC
+                                                 GC---AT--C AGTC-ATGCT AATTATGTTT -CCCTCAATA GGAAGCCGCC
+                                                 GC---AT--C AGTC-ATGCT AATCATGTTT -CCCTCAATA GGAAGCCGCC
+                                                 GC---AT--C AGTC-ATGCT AATTATGTTT -CCCTCAATA GGAAGCCGCC
+                                                 ----GGTT-C A-TT-GTACT AATCATA-CT TCAATCAATA GGAAGCCGCC
+                                                 GT--GGTT-C A-CC-GTGCT GATCATGTTT -CAATCAATA GGAAGCCGCC
+                                                 GT--GGTT-C A-TT-GTGCT GATCATGTTT -CAACCAATA GGAAGCCGCC
+                                                 GT--GGTT-C A-TT-GTGCT GATCATGATT -CAATCAATA GGAAGCCGCC
+
+                                                 GAACTCGGCA AGGGTTCTTT CAAGTACGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCTTT CAAGTACGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTATGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCTTT CAAGTATGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTACGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTACGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTACGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTACGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTACGCT TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTATGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGAA AGGGTTCCTT CAAGTACGCA TGGGTTCTTG ACAAGCTCAA
+                                                 GAGCTCGGCA AGGGTTCTTT CAAGTACGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTACGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCTTT CAAGTACGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTATGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCTTT CAAGTATGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTACGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTACGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTATGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAGCTCGGCA AGGGTTCTTT CAAGTATGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGAA AGGGTTCTTT CAAGTATGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTATGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTATGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCTTT CAAGTATGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTATGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTATGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTACGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTATGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTACGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTACGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTACGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTACGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTACGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCCTT CAAGTATGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCTTT CAAGTATGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCTTT CAAGTATGCG TGGGTTCTTG ACAAGCTCAA
+                                                 GAACTCGGCA AGGGTTCTTT CAAGTATGCG TGGGTTCTTG ACAAGCTCAA
+
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA TATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA TATCGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA TATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTG TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTG TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCTGAGCGT GAGCGTGGTA TCACGATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCTGAGCGT GAGCGCGGTA TCACGATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCTGAGCGT GAGCGCGGTA TCACGATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCTGAGCGT GAGCGTGGTA TCACGATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCTGAGCGT GAGCGCGGTA TCACGATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTG TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+                                                 GGCCGAGCGT GAGCGTGGTA TCACCATCGA CATTGCCCTC TGGAAGTTCG
+
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAG ATACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCCG ATACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACTG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG
+                                                 AGACTCCCAG ATACTATGTC ACCG
+                                                 AGACTCCCAA GTACTATGTC ACCG

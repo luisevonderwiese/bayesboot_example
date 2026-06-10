@@ -1,0 +1,304 @@
+ 15 903
+Geomydoecus_alcorni_12_1820_2                        AGGTTTAGTT TTAAGGGTTT TAGTTCGTAT AGAATTAGCT GAAGCAGGGA
+Geomydoecus_bulleri_10_1695_1                        AGGGTTAATT CTAAGGGTGT TAATCCGTAT AGAGATGGGT GAAGCTGGGA
+Geomydoecus_bulleri_11_1588_1                        AGGATTAATT CTAAGGGTGT TAATCCGTAT AGAGTTGGGT GAAGCTGGGA
+Geomydoecus_bulleri_3_1505_1                         AGGATTGGTT TTGAGAGTGC TAATTCGTAT AGAGTTGGGT GAAGCTGGGA
+Geomydoecus_bulleri_4_1589_51                        AGGGTTGGTT TTGAGAGTGC TAATTCGTAT AGAGTTAGGT GAAGCTGGGA
+Geomydoecus_bulleri_5_1696_1_8_mix                   AGGGTTAATC CTAAGAGTAC TAATTCGTAT GGAGTTGGGC GAAGCTGGGA
+Geomydoecus_bulleri_6_1697_2                         AGGGTTAATT CTAAGGGTGT TAATCCGTAT AGAGTTGGGT GAAGCTGGGA
+Geomydoecus_bulleri_7_1692_T_J_mix                   AGGATTAATT CTAAGGGTAC TAATCCGTAT AGAGTTGGGC GAAGCTGGAA
+Geomydoecus_burti_9_1586_22                          AGGGTTAGTT CTAAGGGTGT TAATCCGTAT AGAGTTGGGT GAAGCTGGGA
+Geomydoecus_coronadoi_DQ200338coronadoi.txt          AGGCTTAATG CTAAGAGTTT TAATCCGAAT GGAGCTGGCT GAGGCAGGAA
+Geomydoecus_mexicanus_DQ200317mexicanus.txt          AGGTTTAATA CTTAGGGTGT TAATTCGAAT AGAGCTTGCA GAAGCTGGGA
+Geomydoecus_nadleri_2_1590_1                         AGGTTTAGTT TTAAGGGTGT TGATTCGTAT AGAATTAGCC GAAGCTGGAA
+Geomydoecus_pricei_1_1689_51                         AGGGATGGTT TTGAGGGTTC TCATCCGTAT AGAGTTAGCT GAAGCTGGGA
+Geomydoecus_veracruzensis_DQ200333veracruzensis.txt  AGGTTTAGTT TTTAGAGTGA TTATCCGAAT AGAGTTGGCC GAGGCAGGCA
+Geomydoecus_wernecki_DQ200298wernecki.txt            GGGTTTGATT TTGAGGGTTT TAGTTCGAAT GGAGCTAGCT GAGGCTGGCA
+
+                                                     AGTATATTTT AGATAGACAT ATTTTTAATG TATGTGTGAC TAGACATGCT
+                                                     AATACGTGGT GGATAGGCAT ATTTTTAATG TTTGTGTCAC TAGACATGCT
+                                                     AATACGTGGT GGATAGACAT ATTTTTAATG TTTGTGTCAC TAGACATGCT
+                                                     AGTATGTGGT GGATAGACAT ATTTTCAATG TTTGTGTTAC TAGCCATGCT
+                                                     AGTATGTGGT GGATAGGCAT ATTTTCAATG TTTGTGTTAC TAGCCATGCT
+                                                     AATATGTGAT GGATAGGCAT ATTTTTAATG TTTGTGTTAC TAGACATGCT
+                                                     AATACATGAT GGATAGGCAT ATTTTTAATG TTTGTGTCAC TAGACATGCT
+                                                     AATATGTGAT GGATAGACAT ATTTTTAATG TTTGTGTTAC TAGACATGCT
+                                                     AATACATTAT GGATAGACAT ATTTTTAATG TTTGTGTCAC TAGACATGCT
+                                                     AGTACATGGT GGATAGGCAT ATTTTCAATG TGTGCGTCAC CAGCCACGCT
+                                                     AGTATATTAT GGACGGGCAT ATTTTTAATG TGTGCGTTAC TAGCCACGCA
+                                                     AGTATGTGTT AGATAGACAT ATTTTTAATG TTTGTGTAAC CAGGCATGCA
+                                                     AGTATATTAT AGACAGACAT ATTTTTAATG TTTGTGTGAC CAGACATGCT
+                                                     AATATGTAAT GGATAGGCAC ATTTTCAATG TGTGTGTAAC CAGTCATGCC
+                                                     AGTATATTTT GGATAGACAT ATTTTTAATG TTTTTGTAAC CAGACATGCT
+
+                                                     TTTTTGATAA TTTTTTTTAT AGTTATACCC ACCATGATTG GTGGATTTGG
+                                                     TTCTTAATAA TTTTTTTTTT AGTTATACCC ACAATAATTG GGGGTTTTGG
+                                                     TTCTTAATAA TTTTTTTTTT AGTTATACCC ACAATAATTG GGGGTTTTGG
+                                                     TTTTTAATGA TTTTTTTTTT AGTTATACCC ACGATGATCG GGGGTTTTGG
+                                                     TTTTTAATGA TTTTTTTTTT AGTTATACCC ACGATGATCG GGGGTTTTGG
+                                                     TTCTTAATGA TTTTTTTTTT AGTTATACCT ACAATAATTG GGGGTTTTGG
+                                                     TTCTTAATAA TTTTTTTTTT AGTTATACCC ACAATAATTG GGGGTTTTGG
+                                                     TTCTTAATGA TTTTTTTTTT AGTTATACCC ACAATAATTG GGGGTTTTGG
+                                                     TTCTTAATAA TTTTTTTTTT AGTTATACCC ACAATAATTG GGGGTTTTGG
+                                                     TTCCTTATAA TTTTTTTTAT GGTCATACCC ACAATAATCG GTGGTTTTGG
+                                                     TTTCTTATAA TTTTTTTTTT TGTAATACCA ACAATAATTG GAGGGTTTGG
+                                                     TTTTTAATGA TTTTTTTTAT AGTAATACCC ACAATGATTG GGGGTTTTGG
+                                                     TTTTTGATGA TTTTTTTTAT AGTTATACCA ACGATAATTG GTGGTTTTGG
+                                                     TTTTTGATAA TTTTTTTTAT GGTTATACCC ACTATAATTG GTGGTTTTGG
+                                                     TTTTTAATAA TTTTTTTTAT GGTTATACCC ACAATGATTG GGGGGTTTGG
+
+                                                     GAATTGATTA CTTCCGTTGA TGTTAGGGGC TCCGGATATA GCATTTCCTC
+                                                     AAATTGATTA CTTCCTTTAA TGCTAGGTGC CCCAGATATA GCTTTCCCTC
+                                                     AAATTGATTA CTTCCTTTAA TACTAGGTGC CCCAGATATA GCTTTCCCTC
+                                                     GAATTGACTC CTCCCTTTAA TGTTGGGTGC CCCAGATATG GCTTTTCCCC
+                                                     AAATTGACTC CTCCCGTTAA TATTGGGTGC CCCAGATATG GCTTTTCCCC
+                                                     GAATTGATTA CTTCCTTTAA TATTGGGTGC CCCAGATATA GCTTTCCCCC
+                                                     AAATTGATTA CTTCCTTTAA TACTAGGTGC CCCAGATATA GCTTTCCCTC
+                                                     GAATTGATTA CTTCCTTTAA TATTAGGTGC CCCAGATATA GCTTTCCCTC
+                                                     AAATTGATTA CTCCCTTTAA TACTAGGTGC CCCGGATATA GCTTTCCCTC
+                                                     TAATTGGTTG CTACCAATAA TATTGGGAGC CCCAGACATG GCTTTTCCTC
+                                                     AAATTGACTT CTACCTATGA TATTAGGAGC TCCTGATATG GCTTTCCCAC
+                                                     GAATTGACTT CTTCCATTGA TATTAGGTGC TCCGGACATG GCCTTTCCTC
+                                                     GAATTGATTA CTCCCATTAA TGTTAGGTGC TCCTGATATA GCTTTCCCTC
+                                                     TAATTGACTT CTTCCAATAA TATTAGGTGC CCCTGATATG GCCTTTCCTC
+                                                     TAATTGGTTA CTTCCGTTGA TGTTAGGGGC ACCGGATATA GCTTTCCCTC
+
+                                                     GGTTAAATAA TTTAAGATTT TGATTATTAA TCCCTTCTCT TGGGTTACTT
+                                                     GTTTAAACAA TTTGAGGTTT TGGTTGTTGC TCCCATCCTT GAGAATGCTT
+                                                     GTTTAAACAA TTTGAGGTTT TGGTTGTTAT TCCCATCCTT GAGAATGCTT
+                                                     GTTTAAACAA TTTGAGGTTT TGGTTGTTGT TCCCATCTTT GGTAATGCTT
+                                                     GTTTAAATAA TTTGAGGTTT TGATTGTTGT TCCCATCTTT GGTAATGCTT
+                                                     GTTTAAACAA TTTGAGGTTT TGGTTGTTAT TTCCATCCTT AAGAATGCTT
+                                                     GTTTAAACAA TTTGAGGTTT TGGTTGTTAT TTCCATCCTT GAGAATGCTT
+                                                     GTTTAAACAA TTTGAGGTTT TGGTTGTTAT TCCCATCCTT AGGAATGCTT
+                                                     GTTTAAACAA TTTGAGGTTT TGGTTGTTAT TTCCATCCTT GAGAATGCTT
+                                                     GCTTAAATAA CTTGAGGTTT TGACTGCTTT TTCCTTCTTT GATTTTTCTT
+                                                     GTCTTAATAA TTTGAGGTTT TGGTTGTTAA TTCCATCACT ATTTTTATTG
+                                                     GACTGAACAA TTTAAGTTTT TGGTTGTTAT TCCCATCCCT AAGAATACTT
+                                                     GGTTAAACAA TTTGAGTTTT TGACTACTTT TACCATCTCT TGGGTTGCTT
+                                                     GATTGAATAA CCTGAGGTTT TGGCTACTAC TCCCCTCGTT AATCTTACTT
+                                                     GTCTTAATAA CTTGAGCTTT TGGTTGTTAA TCCCCTCTCT AAGGTTTCTT
+
+                                                     TTACTTAGGA GGATTTTAGG GGATGGTGTA GGTACAGGGT GAACTGTATA
+                                                     TTGTTGAGAA GAGTTTTAGG TGATGGGGTA GGTACAGGGT GAACAGTCTA
+                                                     TTGTTGAGGA GAGTTTTAGG TGATGGGGTA GGTACAGGGT GAACAGTCTA
+                                                     TTATTGAGAA GGGTTATGGG TGATGGGGTA GGAACAGGTT GGACTGTTTA
+                                                     TTATTAAGAA GGGTTATGGG CGATGGGGTA GGAACAGGAT GAACTGTTTA
+                                                     TTGTTAAGAA GGGTTTTAGG TGATGGGGTA GGTACAGGGT GGACAGTCTA
+                                                     TTGTTTAGAA GAGTTTTAGG TGATGGGGTA GGTACAGGGT GAACAGTCTA
+                                                     TTGTTAAGAA GGGTTTTAGG AGATGGAGTA GGTACAGGGT GAACAGTCTA
+                                                     TTGTTTAGAA GAGTTTTAGG TGATGGGGTA GGTACAGGGT GAACAGTTTA
+                                                     TTGTTAAGTA GAATTTTAGG TGACGGGGTG GGAACAGGCT GGACAGTTTA
+                                                     TTGATGAGTA GGGTGTTAGG GGATGGAGTA GGAACTGGTT GAACAGTATA
+                                                     TTATTAAGAA GAGTAATAGG TGATGGGGTA GGGACAGGAT GGACAGTCTA
+                                                     TTAATGAGAA GAGTGCTGGG TGATGGAGTG GGAACAGGGT GAACAGTCTA
+                                                     CTACTTAGTA GAATTTTAGG TGACGGGGTA GGAACGGGAT GAACAGTGTA
+                                                     CTTTTAAGTA GAGTTCTTGG GGAAGGCGTG GGAACAGGTT GAACGGTTTA
+
+                                                     TCCCCCGTTA TCTAGAGGTC TTGGTCAACC AAGATTTTCT GTTGATTTAT
+                                                     CCCCCCTTTA TCTAGAGGTC TTGGACAACC CGGGTTGTCG GTGGATTTAG
+                                                     TCCCCCTTTA TCTAGAGGTC TTGGACAACC CGGGTTGTCG GTGGATTTAG
+                                                     CCCCCCCTTG TCTAGGGGGA TTGGCCAACC CGGTTTGTCA GTGGATTTGG
+                                                     CCCCCCCTTA TCTAGGGGGC TTGGCCAACC TGGTTTGTCG GTGGATTTGG
+                                                     TCCTCCCTTA TCTAGAGGTC TCGGACAACC CGGGTTGTCC GTGGATTTAG
+                                                     CCCCCCTTTA TCTAGAGGTC TTGGACAACC CGGGTTGTCA GTGGATTTAG
+                                                     CCCTCCTTTA TCTAGAGGTC TTGGACAACC CGGGTTGTCC GTGGATCTAG
+                                                     TCCCCCTTTA TCTAGAGGTC TTGGACAACC CGGGTTGTCA GTGGATTTAG
+                                                     CCCTCCTTTG TCTAGAGGTT TGGGCCAACC AGGACCTTCG GTAGATTTAG
+                                                     CCCCCCCTTA TCTAGTGAGC TTGGTCAACC AAGGGTTTCG GTTGATTTAT
+                                                     CCCTCCCCTA TCAAGAAGGT TAGGTCAACC TGGGTTGTCG GTTGATTTGG
+                                                     TCCTCCTCTT TCAAGTAGGT TGGGTCAACC CGGTTTATCA GTGGATTTAT
+                                                     CCCCCCTTTA TCTAGAGGGT TAGGGCAGCC TGGCCTTTCT GTTGATTTGG
+                                                     CCCACCTTTA TCTAGTAGTC TTGGTCAACC CAGGTTTTCG GTAGATTTAT
+
+                                                     CAATTTTCTC TTTACATTTA GCTGGGGTTA GGAGAATTAT AGGGGCAGTT
+                                                     CAATCTTCTC TTTACACTTG GCTGGGGCTA GGAGGATTAT AGGAGCTGTA
+                                                     CAATCTTCTC TTTACACTTG GCTGGGGCTA GGAGGATTAT AGGAGCTGTA
+                                                     CAATTTTTTC TTTACACTTA GCTGGAGCAA GAAGGATTAT AGGGGCTGTA
+                                                     CAATTTTTTC TTTACACTTA GCTGGGGCAA GAAGGATTAT AGGGGCTGTA
+                                                     CGATCTTCTC TTTACACTTG GCTGGGGCTA GGAGAATTAT AGGAGCTGTA
+                                                     CAATCTTCTC TTTACACTTG GCTGGGGCTA GGAGGATTAT AGGAGCTGTA
+                                                     CAATCTTCTC TTTGCACTTG GCTGGGGCTA GGAGGATTAT AGGAGCTGTA
+                                                     CAATCTTCTC TTTACACTTG GCTGGGGCTA GGAGGATTAT AGGAGCTGTA
+                                                     CAATTTTTTC TCTTCATCTA GCTGGACTGA GGAGAATTTT AGGCGCAGTT
+                                                     CTATTTTCTC TCTTCATTTA GCCGGTGCAA GGAGAATTAT GGGTGCTGTA
+                                                     CAATCTTTTC TTTACACTTA GCTGGGGCTA GAAGGATTAT GGGGGCTGTG
+                                                     CCATTTTTTC TTTACATCTA GCTGGGGCTA GAAGAATTAT AGGGGCTGTG
+                                                     CCATTTTCTC CCTACATTTA GCTGGGGCAA GAAGGATTAT GGGCGCAGTG
+                                                     CCATTTTCTC CTTACATTTA GCTGGGGCTA GCAGGATTAT GGGTGCTGTA
+
+                                                     AATTTTATTT CTACAGTTTT AAATCTTTGG GTGGATAAAT CAAAATATGA
+                                                     AATTTTATCT CTACGGTTTT AAATCTTTGA GTTGAGAAGT CTAAGTATGA
+                                                     AATTTTATCT CTACGGTTTT AAATCTTTGA GTTGAGAAGT CTAAGTATGA
+                                                     AATTTTATCT CTACGGTTTT AAATCTTTGA GTTGAGAAGT CTAAGTATGA
+                                                     AATTTTATCT CTACGGTTTT AAATCTTTGA GTTGAGAAGT CTAAATATGA
+                                                     AATTTTATCT CTACGGTTTT AAATCTTTGA GTTGAGAAGT CTAAATATGA
+                                                     AATTTTATCT CTACGGTTTT AAATCTTTGA GTTGAGAAGT CTAAGTATGA
+                                                     AATTTTATCT CTACGGTTTT AAATCTTTGG GTTGAGAAGT CTAAATATGA
+                                                     AATTTTATCT CTACGGTTTT AAATCTTTGA GTTGAGAAGT CTAAGTATGA
+                                                     AATTTTATTT CCACAGTCAT AAATTTATGG GTTGAGAAGT CTAAATACGA
+                                                     AATTTTATTT CTACTGTAAT TAATCTTTGG GTGGAGAAAT CTAAGTACGA
+                                                     AACTTTATTT CTACAGTTTT AAACCTTTGG GTTGAAAAGT CTAAATATGA
+                                                     AATTTTATTT CTACAGTTTT AAACCTTTGG GTAGAGAAAT CCAAGTATGA
+                                                     AATTTTATTT CCACAGTTTT AAATTTGTGA ACTGGCAAAT CCAGGTTTGA
+                                                     AATTTTATTT CTACGGTTTT AAATCTTTGG TCGGATAAAT CCAAGTATGA
+
+                                                     TTCAATGAGT TTATTTGGAT GATCCGTGGT GATTACTGCG GTCCTACTCC
+                                                     TTTGATGGCT TTGTTTTGTT GGTCAGTTGT AATCACTGCT GTTTTACTCC
+                                                     TTTGATGGCT TTGTTTTGTT GGTCAGTTGT AATCACTGCT GTTTTACTCC
+                                                     TTTAATGGCT TTGTTTTGTT GGTCAGTTGT CATCACTGCT GTTTTACTTC
+                                                     TTTAATGGCT CTGTTTTGTT GATCAGTTGT CATCACTGCT GTTTTACTTC
+                                                     TTTGATGGCT TTGTTTTGTT GATCAGTTGT TATYACTGCT GTTTTACTCC
+                                                     TTTGATGGCT TTGTTTTGTT GGTCAGTTGT AATTACTGCT GTTTTACTCC
+                                                     TTTGATGGCT TTGTTTTGTT GATCGGTTGT TATCACTGCT GTCTTACTCC
+                                                     TTTGATGGCT TTGTTTTGTT GGTCAGTTGT AATTACTGCT GTTTTACTCC
+                                                     CTTGATGAAT CTTTTTTGTT GGTCTGTTGT AATTACTGCC GTTTTGTTGC
+                                                     TTTGATGAGT TTATTTTGTT GATCTGTAGT AATTACCGCT GTACTTTTAT
+                                                     TTTAATAGCT TTATTTTGTT GGTCTGTAGT TATCACTGCT GTTTTACTTC
+                                                     TTTAATGAGA TTGTTTAGCT GGTCGGTAGT TATTACTGCT GTCCTTCTTT
+                                                     CCTGATAGGG TTATTCTGCT GGTCTGTGGT TATTACTGCA GTGTTACTTT
+                                                     TTTGATAAGC CTTTTCAGTT GGTCAGTCGT AATTACTGCT GTTTTACTTT
+
+                                                     TTTTATCCCT CCCAGTTTTA GCTGGAGGAA TTACGATATT ATTACTTGAT
+                                                     TTCTTTCCCT TCCTGTTTTG GCAGGAGGAA TTACTATGCT TTTATTAGAT
+                                                     TTCTTTCCCT TCCTGTTTTG GCAGGGGGAA TTACTATGCT TTTATTAGAT
+                                                     TTCTTTCCCT TCCCGTTTTA GCAGGGGGGA TTACCATGCT TTTGTTAGAT
+                                                     TTCTCTCCCT TCCCGTTTTA GCAGGGGGGA TTACCATGCT TTTGTTAGAT
+                                                     TTCTTTCCCT TCCTGTTTTG GCAGGAGGAA TTACCATGCT TTTATTAGAT
+                                                     TTCTTTCTCT TCCTGTTTTG GCAGGAGGGA TTACTATGCT TTTATTAGAT
+                                                     TTCTCTCCCT TCCTGTTTTG GCAGGGGGAA TCACCATGCT TTTATTAGAT
+                                                     TTCTTTCTCT TCCTGTTTTG GCGGGAGGGA TTACTATGCT TTTATTAGAT
+                                                     TACTTTCACT TCCAGTCCTG GCGGGCGGCA TCACCATGCT TTTACTTGAT
+                                                     TATTGTCTTT GCCAGTTTTA GCTGGTGGAA TTACGATGTT ATTGTTAGAT
+                                                     TTCTCTCCCT TCCGGTTTTA GCGGGTGGAA TTACAATACT TTTGTTAGAT
+                                                     TGTTATCGCT TCCAGTTTTA GCTGGTGGTA TTACGATACT GCTGTTAGAT
+                                                     TACTATCTCT CCCGGTTTTA GCAGGGGGTA TTACCATGCT TTTATTAGAT
+                                                     TATTATCTTT ACCCGTCTTA GCGGGTGGTA TTACCATGCT TTTGTTAGAT
+
+                                                     CGAAACATAA ATTGTAGATT TTTTGATCCA GTAGGAGGGG GGGATCCGAT
+                                                     CGGAATTTAA ATTGTAGGTT TTTTGATCCT GTTGGTGGGG GAGATCCGAT
+                                                     CGGAATTTAA ATTGTAGGTT TTTTGATCCT GTTGGTGGGG GAGATCCAAT
+                                                     CGGAATATGA ATTGTAGGTT CTTTGATCCT ATTGGTGGGG GTGATCCAAT
+                                                     CGGAATATAA ATTGTAGATT CTTTGATCCT ATTGGTGGGG GTGATCCAAT
+                                                     CGGAATTTAA ATTGTAGGTT TTTTGATCCT GTTGGTGGGG GTGATCCAAT
+                                                     CGTAATTTAA ATTGTAGGTT TTTTGATCCT GTTGGTGGGG GAGATCCAAT
+                                                     CGGAATTTAA ATTGTAGGTT TTTTGATCCT GTTGGTGGGG GTGATCCAGT
+                                                     CGGAATTTAA ATTGTAGGTT TTTTGATCCT GTTGGTGGGG GAGATCCAAT
+                                                     CGAAATATAA ATTGTAGGTT TTTTGACCCA GTAGGCGGCG GCGATCCGGT
+                                                     CGGAACATAA ATTGTAGATT TTTTGATCCA ATTGGAGGGG GGGATCCAAT
+                                                     CGGAATATAA ATTGTAGGTT TTTTGATCCT GTAGGAGGGG GTGATCCAAT
+                                                     CGAAACATAA ATTGTAGGTT TTTTGACCCT GTAGGCGGTG GTGATCCTGT
+                                                     CGGAACATAA ATTGTAGGTT TTTCGATCCG GTGGGCGGAG GAGATCCAAT
+                                                     CGAAATGTTA ATTCTAGGTT TTTTGACCCG GTGGGAGGGG GAGATCCAAT
+
+                                                     TTTATATCAA CATTTGTTTT GATTTTTTGG TCACCCTGAA GTTTATATTC
+                                                     TTTATATCAG CATTTGTTTT GATTTTTTGG TCACCCAGAA GTTTATATCC
+                                                     TTTATATCAG CATTTGTTTT GATTTTTTGG TCACCCAGAA GTTTATATCC
+                                                     TTTATATCAA CATTTGTTTT GGTTTTTTGG TCACCCAGAA GTTTACATTC
+                                                     TTTATATCAG CATTTGTTTT GATTTTTTGG TCACCCAGAA GTTTACATTC
+                                                     TTTATACCAG CATTTATTTT GATTTTTTGG TCACCCAGAA GTTTACATTC
+                                                     TTTATACCAG CATTTGTTTT GATTTTTTGG TCACCCAGAA GTTTATATCC
+                                                     TTTATATCAA CATTTGTTTT GATTTTTTGG TCACCCAGAA GTTTACATCC
+                                                     TTTATATCAG CATTTGTTTT GATTTTTTGG TCACCCGGAA GTTTATATCC
+                                                     TCTTTACCAA CACTTGTTTT GATTTTTTGG ACACCCTGAG GTTTACATTT
+                                                     TTTATATCAA CATTTATTTT GATTTTTTGG CCATCCAGAG GTATATATTT
+                                                     TTTATACCAA CACTTGTTTT GATTTTTTGG CCACCCAGAG GTTTATATTC
+                                                     GTTGTACCAG CATTTATTTT GATTTTTTGG TCACCCTGAG GTGTATATTT
+                                                     TTTATATCAA CACTTGTTTT GGTTTTTTGG CCACCCCGAG GTTTACATTT
+                                                     TTTATATCAA CATTTGTTTT GATTTTTTGG TCATCCAGAG GTTTATATTC
+
+                                                     TAATCCTCCC AGGATTCGGT TTAATTTCCC ATATCGTTTT ATTTGAAAGA
+                                                     TTATTCTCCC CGGATTTGGC TTAATTTCCC ATATCATTTT GTTTGAAAGT
+                                                     TTATTCTTCC CGGATTTGGC TTAATTTCTC ATATCATTTT GTTCGAAAGT
+                                                     TTATTCTCCC TGGGTTTGGG TTGATTTCTC ATATTATTTT ATTTGAAAGT
+                                                     TTATTCTCCC TGGGTTTGGG TTGATTTCTC ATATTATTTT ATTTGAAAGC
+                                                     TTATTCTTCC CGGGTTTGGT TTAATCTCCC ATATCATTTT ATTTGAGAGT
+                                                     TTATTCTCCC CGGATTTGGT TTAATTTCTC ATATCATTTT GTTTGAAAGT
+                                                     TTATTCTTCC TGGGTTTGGT TTAATCTCCC ATATTATTTT GTTTGAGAGT
+                                                     TTATTCTCCC TGGATTTGGT TTAATTTCTC ATATCATTTT GTTTGAAAGT
+                                                     TGATTCTTCC TGGTTTCGGC CTGATTTCTG CAATTATTTT ATTGGAAAGA
+                                                     TAATTTTACC CGGATTTGGA TTAATTTCCC AAATTATTTT ATTTGAGAGA
+                                                     TTATTCTCCC TGGGTTTGGT TTGATTTCTC ACATCATTTT ACTTGAAAGA
+                                                     TAATTCTCCC TGGCTTTGGG TTAATTTCTC ACATCATTTT GTTTGAAAGA
+                                                     TAATTCTCCC AGGATTTGGT TTGATTTCTC ATATTATTTT ACTGGAAAGG
+                                                     TTATTCTACC AGGATTTGGA TTAATTTCTC ACATTATTTT GTTTGAGAGA
+
+                                                     GGAAAAAAAC AGGTTTTTGG GACAGTGGGT ATGGTTTATG CTATGACGGC
+                                                     GGAAAAAAAC AAGTTTTTGG TACGGTAGGT ATGATTTATG CTATAATAGC
+                                                     GGAAAAAAAC AAGTTTTTGG TACGGTGGGT ATGATTTATG CTATAATAGC
+                                                     GGTAAGAAGC AAGTTTTTGG TACAGTTGGG ATGATTTATG CTATAATAGC
+                                                     GGTAAGAAGC AAGTTTTTGG TACAGTTGGG ATGATTTATG CTATAATAGC
+                                                     GGGAAAAAAC AAGTTTTTGG TACGGTGGGT ATGATTTATG CTATAATAGC
+                                                     GGAAAAAAAC AAGTTTTTGG TACGGTGGGT ATGATTTATG CTATAATAGC
+                                                     GGAAAAAAAC AAGTTTTTGG TACGGTAGGT ATGATTTATG CTATAATAGC
+                                                     GGGAAAAAAC AAGTTTTTGG TACGGTGGGT ATGATTTATG CTATAATAGC
+                                                     GGTAAAAAGC AGGTTTTCGG GACTGTCGGG ATGATTTACG CTATAATAGC
+                                                     GGGAAAAAAC AAGTTTTTGG GACAATTGGT ATAATTTATG CAATAATGGC
+                                                     GGAAAGAAAC AAGTATTTGG CACTGTGGGG ATAATTTATG CTATGATGGC
+                                                     GGAAAAAAAC AGGTTTTTGG AACAATTGGG ATGATTTATG CAATAATAGC
+                                                     GGAAAGAAAC AAGTTTTTGG GACTGTCGGG ATGATTTATG CTATGATAGC
+                                                     GGAAAAAAGC AGGTTTTTGG TACGGTTGGA ATGGTTTATG CAATAATGGC
+
+                                                     AATTGGAGTT TTAGGATTTG TAGTTTGAGC TCATCACATA TTTACTGTTG
+                                                     AATTGGGGTT CTTGGATTTG TTGTATGAGC TCACCACATA TTTACAGTTG
+                                                     AATTGGGGTT CTTGGATTTG TTGTATGAGC TCACCACATA TTCACTGTTG
+                                                     AATTGGAGTT CTTGGGTTTG TGGTGTGGGC CCATCATATG TTCACGGTTG
+                                                     AATTGGAGTT CTTGGGTTTG TGGTGTGGGC CCATCATATG TTCACGGTTG
+                                                     AATTGGGGTT CTTGGATTTG TTGTGTGAGC TCACCACATA TTTACAGTTG
+                                                     AATTGGGGTT CTTGGGTTTG TTGTATGAGC TCACCACATA TTTACAGTTG
+                                                     AATTGGGGTT CTTGGGTTTG TTGTGTGAGC TCACCATATA TTTACAGTTG
+                                                     AATTGGGGTT CTTGGGTTTG TTGTATGAGC TCACCACATA TTTACAGTTG
+                                                     AATTGGTGTT TTGGGCTTTG TAGTTTGAGC TCACCATATG TTTACTGTAG
+                                                     AATTGGTGTT TTAGGTTTCG TGGTATGGGC TCATCATATA TTTACTGTAG
+                                                     AATTGGGGTT CTTGGTTTTG TTGTATGAGC TCATCACATG TTTACGGTTG
+                                                     AATTGGTGTT CTTGGTTTTG TGGTGTGGGC TCACCACATA TTTACTGTGG
+                                                     AATTGGAGTT CTCGGGTTCG TAGTCTGAGC ACACCATATG TTTACGGTTG
+                                                     TATTGGGATT CTTGGGTTTG TGGTATGAGC TCACCACATG TTTACTGTTG
+
+                                                     GTATGGATGT GGATAGGCGT GCATATTTTA CTAGTGCCAC TATGATTATT
+                                                     GGATAGATGT AGATAGACGG GCTTATTTCA CAAGAGCTAC GATGATTATT
+                                                     GGATAGATGT AGACAGACGG GCTTATTTCA CAAGAGCTAC GATAGTTATT
+                                                     GGATAGATGT GGATAGACGG GCGTATTTTA CAAGGGCTAC GATAGTTATT
+                                                     GGATAGATGT GGATAGACGG GCATATTTTA CAAGGGCTAC GATAGTTATT
+                                                     GGATAGATGT AGATAGACGG GCTTATTTCA CAAGAGCTAC GATAGTTATT
+                                                     GGATAGATGT AGATAGACGG GCTTATTTCA CAAGAGCTAC GATAGTTATT
+                                                     GGATAGATGT AGATAGACGG GCTTATTTTA CAAGAGCTAC AATAGTTATT
+                                                     GGATAGATGT AGATAGACGG GCTTATTTCA CAAGAGCTAC GATAGTTATT
+                                                     GTATAGATGT AGACAGCCGG GCTTATTTTA CCAGTGCAAC TATAGTAATT
+                                                     GTATGGATGT AGACAGTCGT GCGTATTTTA CTAGGGCTAC AATAGTAATT
+                                                     GGATAGACGT TGATAGACGG GCTTATTTTA CAAGGGCAAC TATGGTTATT
+                                                     GGATAGATGT GGATAGTCGA GCATATTTTA CCAGAGCAAC AATAATTATT
+                                                     GAATGGATGT CGACAGCCGG GCATATTTCA CTAGAGCCAC TATGGTGATT
+                                                     GAATAGATGT AGATAGTCGG GCATATTTTA CCAGGGCTAC TATGATTATT
+
+                                                     GCAGTTCCCA CTGGTGTTAA GGTTTTTAGG TGGCTTGCAA CGTCTTTCGG
+                                                     GCTGTCCCCA CAGGGGTGAA GGTATTTAGT TGGTTAGCTA CTTCTTTTGG
+                                                     GCTGTCCCCA CAGGGGTGAA GGTATTTAGT TGGTTAGCTA CTTCTTTTGG
+                                                     GCTGTCCCCA CGGGAGTAAA GGTGTTTAGG TGGCTAGCCA CTTCCTTTGG
+                                                     GCTGTCCCTA CGGGAGTAAA GGTGTTTAGG TGGTTAGCTA CTTCCTTTGG
+                                                     GCTGTCCCCA CAGGGGTGAA AGTGTTTAGC TGGTTAGCTA CTTCCTTTGG
+                                                     GCTGTCCCCA CAGGGGTGAA GGTATTTAGT TGATTAGCTA CTTCCTTTGG
+                                                     GCTGTCCCCA CAGGGGTGAA AGTGTTTAGC TGGTTAGCTA CTTCCTTTGG
+                                                     GCTGTCCCCA CAGGGGTGAA GGTATTTAGT TGGTTAGCTA CTTCCTTTGG
+                                                     GCAGTGCCCA CAGGGGTGAA AGTCTTTAGC TGATTGGCCA CCTCTTTTGG
+                                                     GCGGTTCCAA CTGGTGTAAA GGTTTTTAGG TGGTTAGCTA CATCTTTTGG
+                                                     GCAGTACCTA CGGGGGTAAA GGTATTTAGA TGGTTAGCTA CTTCCTTTGG
+                                                     GCAGTTCCTA CAGGCGTAAA AGTTTTCAGA TGGTTAGCAA CGTCTTTTGG
+                                                     GCGGTACCCA CTGGTGTCAA GGTGTTTAGA TGACTGGCTA CTTCTTTTGG
+                                                     GCAGTTCCTA CTGGGGTAAA AGTTTTTAGA TGGTTAGCCA CTTCCTTTGG
+
+                                                     GGG
+                                                     GAG
+                                                     GAG
+                                                     GAG
+                                                     GAG
+                                                     GAG
+                                                     GAG
+                                                     GAG
+                                                     GAG
+                                                     AAG
+                                                     AAG
+                                                     GAG
+                                                     TGG
+                                                     AAG
+                                                     TAG
