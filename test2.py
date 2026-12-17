@@ -2,10 +2,11 @@ import os
 from ete3 import Tree
 from sklearn.metrics import mean_absolute_error
 import numpy as np
+import pandas as pd
 
-rax_super_dir = "raxmlng_results"
-phy_super_dir = "phyml_results"
-msa_dir = "msa"
+rax_super_dir = "raxmlng_test2"
+phy_super_dir = "phyml_test2"
+msa_dir = "msa_dedup"
 
 def get_bipartition(node, all_leaves):
     leaves = set([leaf.name for leaf in node.iter_leaves()])
@@ -45,11 +46,13 @@ def get_support_vectors(tree_path1, tree_path2):
     try:
         t1 = Tree(tree_path1)
     except Exception as e:
+        print(tree_path1)
         print(e)
         return
     try:
         t2 = Tree(tree_path2)
     except Exception as e:
+        print(tree_path2)
         print(e)
         return
     all_leaves1 = set([l.name for l in t1.iter_leaves()])
@@ -74,29 +77,19 @@ def get_support_vectors(tree_path1, tree_path2):
     return (supports1, supports2)
 
 maes = []
+ref_maes = pd.read_csv("ref_maes.csv")
 for msa_fn in os.listdir(msa_dir):
     msa_name = msa_fn.split(".")[0]
     rax_tree_path = os.path.join(rax_super_dir, msa_name, "bootstrap.raxml.support")
-    phy_tree_path = os.path.join(phy_super_dir, msa_name, "bootstrap.raxml.support")
-    #rax_tree_path = os.path.join(phy_super_dir, msa_name, "bootstrap_recompute.raxml.support")
-    #phy_tree_path = os.path.join(phy_super_dir, msa_name, msa_name + ".phy_phyml_tree.txt")
-
-    if not os.path.isfile(phy_tree_path):
-        print("phyml missing")
-        continue
-    if not os.path.isfile(rax_tree_path):
-        print("raxml missing")
-        continue
-    #print(msa_name)
-    #print(Tree(rax_tree_path))
-    #print(Tree(phy_tree_path))
-    rax_supports, phy_supports, = get_support_vectors(rax_tree_path, phy_tree_path)
+    phy_tree_path = os.path.join(phy_super_dir, msa_name, msa_name + ".phy_phyml_tree.txt")
+    
     try:
-        mae = mean_absolute_error(phy_supports,rax_supports)
-        print(mae)
-        maes.append(mae)
+        rax_supports, phy_supports = get_support_vectors(rax_tree_path, phy_tree_path)
+        mae = mean_absolute_error(phy_supports, rax_supports)
+
     except Exception as e:
-        print(e)
+        #print(e)
         continue
-print(len(maes))
-print(np.mean(maes))
+
+    mae_diff = mae - ref_maes[ref_maes["dataset"] == msa_fn].iloc[0]["ref_mae"]
+    assert mae_diff  < 2.0

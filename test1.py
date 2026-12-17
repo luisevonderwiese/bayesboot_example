@@ -31,8 +31,8 @@ def parse_phyml_log_likelihood(path):
     raise ValueError(f"Could not find a PhyML log likelihood in {path!s}")
 
 
-phyml_dir = "phyml_results2"
-raxml_dir = "raxmlng_evaluate"
+phyml_dir = "phyml_test1"
+raxml_dir = "raxmlng_test2"
 
 res = []
 for msa_name in os.listdir(phyml_dir):
@@ -55,7 +55,8 @@ for msa_name in os.listdir(phyml_dir):
         print(e)
         continue
     difference = raxml - phyml
-    res.append([msa_name, phyml, raxml, difference])
+    assert abs(difference) < 0.02
+    #res.append([msa_name, phyml, raxml, difference])
 
-headers = ["msa", "phyml", "raxml", "difference"]
-print(tabulate(res, headers = headers, tablefmt = "pipe", floatfmt = ".2f"))
+#headers = ["msa", "phyml", "raxml", "difference"]
+#print(tabulate(res, headers = headers, tablefmt = "pipe", floatfmt = ".2f"))

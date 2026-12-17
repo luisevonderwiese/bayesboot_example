@@ -2,7 +2,7 @@ import os
 import re
 import shutil
 from Bio import AlignIO
-
+from pathlib import Path
 
 FLOAT_PATTERN = r"[-+]?(?:\d+\.\d*|\.\d+)(?:[eE][-+]?\d+)?"
 FLOAT_RE = re.compile(FLOAT_PATTERN)
@@ -167,9 +167,9 @@ def write_weights(input_path, output_path):
     with open(output_path, "w+") as outfile:
         outfile.write(" ".join(weights) + "\n")
 
-res_super_dir = "phyml_results2"
-out_super_dir = "phyml_processed"
-msa_dir = "msa"
+res_super_dir = "phyml_test1"
+out_super_dir = "phyml_test1_processed"
+msa_dir = "msa_dedup"
 
 for msa_fn in os.listdir(msa_dir):
     msa_name = msa_fn.split(".")[0]
@@ -189,9 +189,10 @@ for msa_fn in os.listdir(msa_dir):
 
 
     weights_dest_path = os.path.join(outdir,  "phyml.weights")
-    command_out_path = os.path.join(res_dir, "out.txt")
+    weights_path = os.path.join(res_dir, msa_fn + "_phyml_weights.txt")
     try:
-        write_weights(command_out_path, weights_dest_path)
+       # write_weights(command_out_path, weights_dest_path)
+       shutil.copy(weights_path, weights_dest_path)
     except Exception as e:
         print(e)
 
