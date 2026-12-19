@@ -6,10 +6,10 @@ phyml_super_dir = "phyml_processed_test1"
 msa_dir = "msa_dedup"
 
 for msa_fn in os.listdir(msa_dir):
+    if not msa_fn.endswith(".phy"):
+        continue
     msa_name = msa_fn.split(".")[0]
     phyml_dir = os.path.join(phyml_super_dir, msa_name)
-    if not os.path.isdir(phyml_dir):
-        continue
     print(msa_name)
     msa_path = os.path.join(msa_dir, msa_fn)
     tree_path = os.path.join(phyml_dir, "phyml.tree")

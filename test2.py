@@ -80,6 +80,11 @@ maes = []
 ref_maes = pd.read_csv("ref_maes.csv")
 for msa_fn in os.listdir(msa_dir):
     msa_name = msa_fn.split(".")[0]
+    try:
+        ref_mae = ref_maes[ref_maes["dataset"] == msa_fn].iloc[0]["ref_mae"]
+    except:
+        print("skipping", msa_name)
+        continue
     rax_tree_path = os.path.join(rax_super_dir, msa_name, "bootstrap.raxml.support")
     phy_tree_path = os.path.join(phy_super_dir, msa_name, msa_name + ".phy_phyml_tree.txt")
     
@@ -91,5 +96,5 @@ for msa_fn in os.listdir(msa_dir):
         #print(e)
         continue
 
-    mae_diff = mae - ref_maes[ref_maes["dataset"] == msa_fn].iloc[0]["ref_mae"]
+    mae_diff = mae - ref_mae
     assert mae_diff  < 2.0

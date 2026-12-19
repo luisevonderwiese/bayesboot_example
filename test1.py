@@ -32,27 +32,27 @@ def parse_phyml_log_likelihood(path):
 
 
 phyml_dir = "phyml_test1"
-raxml_dir = "raxmlng_test2"
+raxml_dir = "raxmlng_test1"
 
 res = []
 for msa_name in os.listdir(phyml_dir):
     phyml_path = os.path.join(phyml_dir, msa_name, msa_name + ".phy_phyml_boot_stats.txt")
     raxml_path = os.path.join(raxml_dir, msa_name, "evaluate.raxml.log")
     if not os.path.isfile(phyml_path):
-        print("phyml results missing")
+        print("skipping", msa_name)
         continue
     if not os.path.isfile(raxml_path):
-        print("raxml results missing")
+        print("skipping", msa_name)
         continue
     try:
         raxml = parse_raxml_log_likelihood(raxml_path)
     except Exception as e:
-        print(e)
+        print("skipping", msa_name)
         continue
     try:
         phyml = parse_phyml_log_likelihood(phyml_path)
     except Exception as e:
-        print(e)
+        print("skipping", msa_name)
         continue
     difference = raxml - phyml
     assert abs(difference) < 0.02

@@ -168,7 +168,7 @@ def write_weights(input_path, output_path):
         outfile.write(" ".join(weights) + "\n")
 
 res_super_dir = "phyml_test1"
-out_super_dir = "phyml_test1_processed"
+out_super_dir = "phyml_processed_test1"
 msa_dir = "msa_dedup"
 
 for msa_fn in os.listdir(msa_dir):

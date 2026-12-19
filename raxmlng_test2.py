@@ -12,5 +12,5 @@ for msa_fn in os.listdir(msa_dir):
     if not os.path.isdir(res_dir):
         os.makedirs(res_dir)
     prefix = os.path.join(res_dir, "bootstrap")
-    command = "./raxml-ng-new --all --extra seq-dup-remove --bayesian on --bs-trees 100 --model GTR+G --adaptive off --force msa_allgaps --threads 1 --seed 1  --msa " + msa_path + " --prefix " + prefix
+    command = "./raxml-ng-bsbayes --all --extra seq-dup-remove --bs-bayes on --bs-trees 100 --model GTR+G --adaptive off --force msa_allgaps --threads 1 --seed 1  --msa " + msa_path + " --prefix " + prefix
     os.system(command)
